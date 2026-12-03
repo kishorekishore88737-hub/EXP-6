@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:*kishore.M* | | **Reg. No.:*26018369* | |
+| **Name:** | kishore M| **Reg. No.:** |26018369 |
 |---|---|---|---|
-| **Date:*03/12/2026* | | **Batch / Section:*2026 - 30* | |
+| **Date:** |3/12/2026| **Batch / Section:** |19EE305 - 260DJ121 |
 
 ---
 
